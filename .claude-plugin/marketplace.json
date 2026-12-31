@@ -1,0 +1,12 @@
+{
+  "name": "whatsapp-local-mcp",
+  "interface": {"displayName": "WhatsApp Local MCP"},
+  "plugins": [
+    {
+      "name": "whatsapp-local",
+      "source": {"source": "local", "path": "./plugins/whatsapp-local"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}
