@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "whatsapp-local",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "MIT",
   "author": {"name": "Igor Kulman"},
   "description": "Read and search locally synced WhatsApp conversations on this Mac.",
@@ -11,7 +11,7 @@
       "interface": {
         "displayName": "WhatsApp Local",
         "shortDescription": "Read and search WhatsApp messages on your Mac",
-        "longDescription": "Read-only access to locally synced WhatsApp text messages. Retrieved messages become ChatGPT conversation context.",
+        "longDescription": "Read-only access to locally synced WhatsApp text messages and current emoji reactions, including reaction times and available participant identities. Retrieved messages become ChatGPT conversation context.",
         "category": "Productivity",
         "capabilities": ["Read"]
       }
